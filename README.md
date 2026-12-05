@@ -1,3 +1,6 @@
+<img width="1376" height="768" alt="トップ画像" src="https://github.com/user-attachments/assets/8e73dc51-adf4-4972-b2dc-d0f2454c1e40" />
+
+
 ## 📚 自己紹介
 
 IT業界約20年の現場対応力 × 法人営業の経験を活かし、ヒアリングから設計・構築・運用改善まで一気通貫で伴走するWEB・LINE構築パートナーです。
